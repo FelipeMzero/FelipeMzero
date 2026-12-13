@@ -63,6 +63,19 @@
 
 <br/>
 
+<!-- ===== DESTAQUE: BO2 ===== -->
+<div align="center">
+
+<h3>🧟 Modder de Black Ops II — Tradução PT-BR Completa (Plutonium)</h3>
+
+<p>Sou o <b>felipemzero</b>, autor da <a href="https://github.com/FelipeMzero/T6"><b>tradução completa em Português Brasileiro do Call of Duty: Black Ops II Zombies para PC</b></a> via Plutonium T6: Zombies (todos os mapas), Multiplayer, menus e HUD.</p>
+
+<p><a href="https://github.com/FelipeMzero/T6">📥 Baixar a tradução</a> · <a href="https://felipemzero.github.io/bo2-traducao-ptbr.html">🌐 Página do projeto</a> · <a href="https://github.com/FelipeMzero/T6-Mods">🛠️ Outros mods BO2</a></p>
+
+</div>
+
+<br/>
+
 <!-- ===== ARSENAL TECNOLÓGICO ===== -->
 <div align="center">
 
